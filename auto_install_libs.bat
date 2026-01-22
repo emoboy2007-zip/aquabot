@@ -1,0 +1,23 @@
+@echo off
+python -m pip install ^
+    anyio==3.7.1 ^
+    APScheduler==3.9.1.post1 ^
+    cachetools==5.0.0 ^
+    certifi==2025.8.3 ^
+    charset-normalizer==3.4.3 ^
+    h11==0.16.0 ^
+    httpcore==1.0.9 ^
+    httpx==0.28.1 ^
+    idna==3.10 ^
+    legacy-cgi==2.6.3 ^
+    pip==25.2 ^
+    python-telegram-bot==22.4 ^
+    pytz==2025.2 ^
+    rfc3986==1.5.0 ^
+    setuptools==80.9.0 ^
+    six==1.17.0 ^
+    sniffio==1.3.1 ^
+    tornado==6.1 ^
+    tzdata==2025.2 ^
+    tzlocal==5.3.1 ^
+    urllib3==1.26.15
